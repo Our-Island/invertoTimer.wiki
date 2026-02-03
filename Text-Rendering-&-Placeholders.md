@@ -4,7 +4,7 @@ invertoTimer treats most player-facing text as more than “just a string”. Be
 
 This is what makes configuration flexible: you can write short, readable texts in YAML, while the plugin turns them into dynamic, localized, styled output at runtime.
 
-## Language Tokens: `{i18n:key}`
+## Language Tokens
 
 The first layer focuses on internationalization. Instead of hardcoding messages directly into configs, you can reference a key from the language bundle using `{i18n:key}`. This keeps your configuration clean and lets you swap languages without rewriting every timer.
 
